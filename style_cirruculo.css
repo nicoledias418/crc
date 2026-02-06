@@ -1,0 +1,88 @@
+body {  
+    background-color: #fffefe;
+    font-family: Arial, Helvetica, sans-serif; 
+    background-image: url(https://i.pinimg.com/736x/06/6b/ef/066bef78a3a35f6cad157f5af964d38d.jpg);
+    background-size: cover;
+    padding: 1rem;
+}
+.fundo-do-fundo {
+    background-image: url(https://i.pinimg.com/736x/56/25/ed/5625ed5f1aa454523926216e3f8d6542.jpg);
+    background-size: 1000px;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 150vh;
+}
+.Texto {
+    text-align:center;
+    padding: 20vh;
+    border-radius: 10px;
+    list-style: none;
+}
+
+.Texto ul {
+    padding: 0;
+    list-style: none;
+}
+header {
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 48px;
+    color: #ff69b4;
+    margin: 0;
+}
+header p {
+    font-size: 18px;
+    color: #666;
+}
+
+.education li {
+    margin-bottom: 8px;
+    padding-bottom: 10px;
+}
+.habilidades li {
+    margin-bottom: 8px;
+    padding-bottom: 10px;
+}
+.container {
+    width: 90%;
+    margin: 40px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0.1);
+}
+.image {
+    text-align: center;
+    margin-bottom: 20px;
+}
+h1 {
+    color: #c41667;
+    font-size: 70px;
+    margin-bottom: 10px;
+}
+h3 {
+    color: #530e3c;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+p {
+    font-family: sans-serif;
+    color: #4e3f3f;
+    font-size: 12px;
+    line-height: 1.6;
+}
+.experiencia li {
+    padding-bottom: 10px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+button {
+    width: 60%;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
